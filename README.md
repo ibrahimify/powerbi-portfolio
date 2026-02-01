@@ -55,6 +55,8 @@ This dashboard provides a comprehensive two-page exploration of the data job mar
 - **Location**: `./data/`
 - **Description**: Aggregated data job listings with salary, location, and requirements
 
+**
+
 ### Power Query Transformations
 - Data cleaning and standardization
 - Column transformations and type conversions
@@ -88,14 +90,13 @@ powerbi-portfolio/
 ├── README.md
 ├── dashboard/
 │   └── Data_Jobs_Dashboard.pbix
-├── data/
-│   └── job_postings_flat.csv
 └── images/
     ├── Dashboard_Overview
     ├── Dashboard_Page1
     ├── Dashboard_Page2
 ```
 
+**Note:** Raw data files are not included due to file size constraints. For access to the dataset, please reach out via email.
 ---
 
 ## Getting Started
@@ -128,4 +129,6 @@ This portfolio demonstrates proficiency in:
 
 ## Contact
 
-For questions or collaboration opportunities, feel free to reach out.
+For questions, collaboration opportunities, or to request access to the raw dataset, feel free to reach out.
+
+Email: muhammadibrahimshoeb@gmail.com
