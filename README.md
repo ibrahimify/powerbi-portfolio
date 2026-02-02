@@ -55,7 +55,7 @@ This dashboard provides a comprehensive two-page exploration of the data job mar
 - **Location**: `./data/`
 - **Description**: Aggregated data job listings with salary, location, and requirements
 
-**
+
 
 ### Power Query Transformations
 - Data cleaning and standardization
@@ -96,7 +96,7 @@ powerbi-portfolio/
     ├── Dashboard_Page2
 ```
 
-**Note:** Raw data files are not included due to file size constraints. For access to the dataset, please reach out via email.
+**Note**: Raw data files are not included due to file size constraints. For access to the dataset, please reach out via email.
 ---
 
 ## Getting Started
